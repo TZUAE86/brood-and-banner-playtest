@@ -6,6 +6,8 @@ This is an **early test version**. Things will break, and much can still change.
 
 ![A village with roofs and stone paths](pictures/nation.jpg)
 
+> **The first test version is not here yet.** It comes in the next days, right on this page. Look in again soon.
+
 ## Get the game
 
 1. Open **[Releases](../../releases)** and download the newest zip.
