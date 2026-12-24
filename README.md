@@ -6,8 +6,6 @@ This is an **early test version**. Things will break, and much can still change.
 
 ![A village with roofs and stone paths](pictures/nation.jpg)
 
-> **The first test version is not here yet.** It comes in the next days, right on this page. Look in again soon.
-
 ## Get the game
 
 1. Open **[Releases](../../releases)** and download the newest zip.
@@ -26,7 +24,7 @@ This is an **early test version**. Things will break, and much can still change.
 
 ## Tell us what you think
 
-Write it under **[Issues](../../issues)** (you need a free GitHub account), or tell the person who sent you here. What helps us most:
+Write it under **[Issues](../../issues)** here on this page, or tell the person who invited you. What helps us most:
 
 - Where did you not know what to do?
 - What was boring, and what made you smile?
@@ -43,4 +41,4 @@ The game sends nothing by itself. We only see what you tell us.
 
 ---
 
-Made by **Vardeglaux**. You may play this test version for free. Please share the link to this page rather than the zip, so that everybody gets the newest one.
+Made by **Vardeglaux**. You were invited to play this early test version. Please don't pass it on, it is only for you.
